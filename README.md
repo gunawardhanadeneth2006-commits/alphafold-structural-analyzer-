@@ -2,8 +2,7 @@
 
 **Zero-Knowledge, Client-Side 3D Protein Confidence & Oncogenic Mutation Impact Workstation**
 
-🔗 **Live Application:** [[https://vercel.app] (https://alphafold-structural-analyzer.vercel.app)
-
+🔗 **Live Application:** [https://vercel.app](https://alphafold-structural-analyzer.vercel.app)
 👨‍🔬 **Author:** A.G. Deneth Mihiranga (ORCID: `0009-0000-3356-0835`)  
 📍 **Location:** Galle, Sri Lanka
 
