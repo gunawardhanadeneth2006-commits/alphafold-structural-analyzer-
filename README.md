@@ -1,9 +1,9 @@
 # 🧬 AlphaFold Structural Analyzer
 
-[![DOI](https://zenodo.org)](https://doi.org)
-[![License: MIT](https://shields.io)](LICENSE)
-[![Live Application](https://shields.io)](https://vercel.app)
-[![Data Source](https://shields.io)](https://ebi.ac.uk)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.2546448.svg)](https://doi.org/10.5281/zenodo.2546448)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Live Application](https://img.shields.io/badge/Live_App-Vercel-000000?logo=vercel)](https://alphafold-structural-analyzer.vercel.app)
+[![Data Source](https://img.shields.io/badge/Data-EMBL--EBI_AlphaFold_v4-0284c7)](https://alphafold.ebi.ac.uk)
 
 **Zero-Knowledge, Client-Side 3D Protein Confidence & Oncogenic Mutation Impact Workstation**
 
