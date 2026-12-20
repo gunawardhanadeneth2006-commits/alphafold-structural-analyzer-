@@ -3,9 +3,9 @@ message: "If you use this software in your research, please cite it as below."
 authors:
   - family-names: "Mihiranga"
     given-names: "A.G. Deneth"
-    orcid: "https://orcid.org"
+    orcid: "https://orcid.org/0009-0000-5356-0835"
 title: "AlphaFold Structural Analyzer: Zero-Knowledge 3D Protein Confidence & Oncogenic Mutation Impact Workstation"
-version: 1.0.1
+version: 1.0.2
 date-released: 2026-12-21
-url: "https://vercel.app"
-repository-code: "https://github.com"
+url: "https://alphafold-structural-analyzer.vercel.app"
+repository-code: "https://github.com/gunawardhanadeneth2006-commits"
