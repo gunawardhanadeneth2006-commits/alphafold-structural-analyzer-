@@ -5,7 +5,7 @@ authors:
     given-names: "A.G. Deneth"
     orcid: "https://orcid.org"
 title: "AlphaFold Structural Analyzer: Zero-Knowledge 3D Protein Confidence & Oncogenic Mutation Impact Workstation"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-21
 url: "https://vercel.app"
 repository-code: "https://github.com"
